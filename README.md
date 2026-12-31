@@ -10,6 +10,8 @@
 ![License](https://img.shields.io/github/license/c0d1ngf1eber/Fika-Server-Setup-Wizard)
 ![Platform](https://img.shields.io/badge/platform-Windows%2010%2F11-blue)
 
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/H5P82DEXYH)
+
 ---
 
 ## 📖 About
